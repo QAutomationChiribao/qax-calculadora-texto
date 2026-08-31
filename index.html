@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Texto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>Calculadora de Texto</h1>
+
+        <p>Ingresá un texto para analizarlo.</p>
+
+        <textarea
+            id="texto"
+            placeholder="Escribí tu texto aquí..."
+            rows="6"
+        ></textarea>
+
+        <div class="acciones">
+            <button id="calcular">Calcular</button>
+            <button id="borrar">Borrar</button>
+        </div>
+
+        <section id="resultado">
+            <h2>Resultado</h2>
+
+            <p>Palabras: <span id="palabras">0</span></p>
+            <p>Caracteres: <span id="caracteres">0</span></p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
